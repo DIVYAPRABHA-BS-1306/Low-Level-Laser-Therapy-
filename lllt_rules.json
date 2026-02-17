@@ -1,0 +1,57 @@
+{
+    "safety_rules": {
+        "infant_warning": "Reduce power by 50% for infants (<2 years).",
+        "children_warning": "Reduce power by 30% for children (2-10 years).",
+        "elderly_warning": "Monitor closely for osteoporotic patients. Avoid high intensity.",
+        "implant_warning": "Avoid direct exposure over metal implants.",
+        "open_wound_warning": "Do not apply laser directly to open surgical wounds."
+    },
+    "treatment_matrix": {
+        "Infant": {
+            "frequency_hz": "5-50",
+            "power_mw_limit": 100,
+            "duration_minutes": "1-2",
+            "wavelength_nm": "600-700"
+        },
+        "Child": {
+            "frequency_hz": "50-500",
+            "power_mw_limit": 250,
+            "duration_minutes": "2-5",
+            "wavelength_nm": "600-800"
+        },
+        "Adult": {
+            "frequency_hz": "1000-5000",
+            "power_mw_limit": 500,
+            "duration_minutes": "5-10",
+            "wavelength_nm": "800-980"
+        },
+        "Elderly": {
+            "frequency_hz": "500-2500",
+            "power_mw_limit": 300,
+            "duration_minutes": "3-7",
+            "wavelength_nm": "800-900"
+        }
+    },
+    "fracture_adjustments": {
+        "Fresh Fracture": {
+            "frequency_mod": "High Hz for pain relief",
+            "sessions": 5,
+            "weeks": 2
+        },
+        "Delayed Union": {
+            "frequency_mod": "Low Hz for bone regeneration",
+            "sessions": 3,
+            "weeks": 6
+        },
+        "Post-surgical": {
+            "frequency_mod": "Mid Hz, avoid incision",
+            "sessions": 4,
+            "weeks": 4
+        },
+        "Osteoporotic": {
+            "frequency_mod": "Gentle pulse, low duty cycle",
+            "sessions": 2,
+            "weeks": 8
+        }
+    }
+}
